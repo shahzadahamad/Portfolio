@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom';
 const CodeEditor = () => {
   const [text, setText] = useState('');
   const fullText = `const developer = {
-  name: 'Shahzad Ahamad P',
+  name: 'Shahzad Ahamad',
   title: 'Self-taught Full Stack Developer',
   stack: ['MongoDB', 'Express', 'React', 'Node.js'],
   passion: 'Building scalable microservices',
@@ -73,7 +73,7 @@ export default function Home() {
             </div>
           </div>
           <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-white mb-6">
-            Hi, I'm <span className="text-accent">Shahzad Ahamad P</span>
+            Hi, I'm <span className="text-accent">Shahzad Ahamad</span>
           </h1>
           <p className="text-xl md:text-2xl text-slate-400 mb-10 max-w-2xl mx-auto">
             A self-taught Full Stack Developer specializing in the MERN stack and clean architectures.
