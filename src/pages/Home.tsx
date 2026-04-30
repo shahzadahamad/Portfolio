@@ -32,18 +32,18 @@ developer.greet();`;
   }, []);
 
   return (
-    <div className="w-full max-w-2xl mx-auto mt-12 bg-[#1e1e1e] rounded-xl overflow-hidden shadow-2xl border border-slate-800">
-      <div className="flex items-center px-4 py-3 bg-[#2d2d2d] border-b border-slate-700">
+    <div className="w-full max-w-2xl mx-auto mt-12 bg-white dark:bg-[#1e1e1e] rounded-xl overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-800">
+      <div className="flex items-center px-4 py-3 bg-slate-100 dark:bg-[#2d2d2d] border-b border-slate-200 dark:border-slate-700">
         <div className="flex gap-2">
           <div className="w-3 h-3 rounded-full bg-red-500"></div>
           <div className="w-3 h-3 rounded-full bg-yellow-500"></div>
           <div className="w-3 h-3 rounded-full bg-green-500"></div>
         </div>
-        <div className="mx-auto text-xs text-slate-400 font-fira flex items-center gap-2">
+        <div className="mx-auto text-xs text-slate-500 dark:text-slate-400 font-fira flex items-center gap-2">
           <Code2 className="w-3 h-3" /> developer.ts
         </div>
       </div>
-      <div className="p-6 text-sm md:text-base font-fira overflow-x-auto text-slate-300">
+      <div className="p-6 text-sm md:text-base font-fira overflow-x-auto text-slate-700 dark:text-slate-300">
         <pre className="m-0">
           <code className="text-accent">{text}</code>
           <span className="inline-block w-2 h-5 bg-accent animate-pulse ml-1 align-middle"></span>
@@ -68,14 +68,14 @@ export default function Home() {
               <img
                 src="https://github.com/shahzadahamad.png"
                 alt="Shahzad Ahamad P"
-                className="relative w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-slate-800 object-cover shadow-2xl"
+                className="relative w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-slate-200 dark:border-slate-800 object-cover shadow-2xl"
               />
             </div>
           </div>
-          <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-white mb-6">
+          <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-slate-900 dark:text-white mb-6">
             Hi, I'm <span className="text-accent">Shahzad Ahamad</span>
           </h1>
-          <p className="text-xl md:text-2xl text-slate-400 mb-10 max-w-2xl mx-auto">
+          <p className="text-xl md:text-2xl text-slate-600 dark:text-slate-400 mb-10 max-w-2xl mx-auto">
             A self-taught Full Stack Developer specializing in the MERN stack and clean architectures.
           </p>
 
@@ -88,7 +88,7 @@ export default function Home() {
             </Link>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-slate-800 text-white font-semibold rounded-lg hover:bg-slate-700 transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3 bg-slate-200 text-slate-900 dark:bg-slate-800 dark:text-white font-semibold rounded-lg hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors"
             >
               Contact Me
             </Link>

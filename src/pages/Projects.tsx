@@ -82,8 +82,8 @@ export default function Projects() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
       >
-        <h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">Featured <span className="text-accent">Projects</span></h2>
-        <p className="text-slate-400 mb-12 max-w-2xl text-lg">
+        <h2 className="text-3xl md:text-4xl font-bold mb-4 text-slate-900 dark:text-white">Featured <span className="text-accent">Projects</span></h2>
+        <p className="text-slate-600 dark:text-slate-400 mb-12 max-w-2xl text-lg">
           Here are some of the projects I've built. Each project represents a milestone in my self-taught journey.
         </p>
 
@@ -94,24 +94,24 @@ export default function Projects() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: i * 0.1 + 0.2 }}
-              className="group bg-slate-900/40 border border-slate-800 rounded-2xl overflow-hidden hover:border-slate-700 hover:bg-slate-900/80 transition-all duration-300 flex flex-col h-full"
+              className="group bg-white dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden hover:border-slate-300 dark:hover:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-900/80 transition-all duration-300 flex flex-col h-full"
             >
               <div className="p-6 flex-grow flex flex-col">
                 <div className="flex justify-between items-start mb-4">
-                  <h3 className="text-xl font-bold text-white group-hover:text-accent transition-colors">
+                  <h3 className="text-xl font-bold text-slate-900 dark:text-white group-hover:text-accent transition-colors">
                     {project.title}
                   </h3>
                   <a
                     href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-slate-400 hover:text-white transition-colors"
+                    className="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors"
                   >
                     <GithubIcon />
                   </a>
                 </div>
                 
-                <p className="text-slate-400 text-sm mb-6 flex-grow">
+                <p className="text-slate-600 dark:text-slate-400 text-sm mb-6 flex-grow">
                   {project.description}
                 </p>
 
@@ -119,7 +119,7 @@ export default function Projects() {
                   {project.stack.map(tech => (
                     <span
                       key={tech}
-                      className="text-xs font-medium px-2.5 py-1 bg-slate-800 text-slate-300 rounded-md"
+                      className="text-xs font-medium px-2.5 py-1 bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 rounded-md"
                     >
                       {tech}
                     </span>
@@ -127,7 +127,7 @@ export default function Projects() {
                 </div>
               </div>
               
-              <div className="px-6 py-4 border-t border-slate-800/50 bg-slate-900/20 flex justify-between items-center">
+              <div className="px-6 py-4 border-t border-slate-200/50 dark:border-slate-800/50 bg-slate-50/50 dark:bg-slate-900/20 flex justify-between items-center">
                 <span className="text-sm text-slate-500 flex items-center gap-1">
                   ★ {project.stars}
                 </span>
@@ -135,7 +135,7 @@ export default function Projects() {
                   href={project.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm font-medium text-accent hover:text-white transition-colors flex items-center gap-1"
+                  className="text-sm font-medium text-accent hover:text-slate-900 dark:hover:text-white transition-colors flex items-center gap-1"
                 >
                   View Source <ExternalLink className="w-4 h-4" />
                 </a>

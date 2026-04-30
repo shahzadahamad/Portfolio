@@ -15,50 +15,50 @@ export default function Contact() {
         className="w-full"
       >
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">Get In <span className="text-accent">Touch</span></h2>
-          <p className="text-slate-400 max-w-2xl mx-auto text-lg">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-slate-900 dark:text-white">Get In <span className="text-accent">Touch</span></h2>
+          <p className="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto text-lg">
             Have a question or want to work together? Feel free to reach out. I'm currently open to new opportunities.
           </p>
         </div>
 
-        <div className="bg-slate-900/50 border border-slate-800 rounded-2xl p-8 md:p-12 text-center shadow-xl">
+        <div className="bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-2xl p-8 md:p-12 text-center shadow-xl">
           <div className="flex flex-col items-center space-y-8">
             <div className="flex flex-col sm:flex-row items-center gap-8 justify-center">
               <div className="flex items-center gap-4">
-                <div className="p-4 bg-slate-800 rounded-full text-accent shadow-lg">
+                <div className="p-4 bg-slate-100 dark:bg-slate-800 rounded-full text-accent shadow-lg">
                   <Mail className="w-6 h-6" />
                 </div>
                 <div className="text-left">
-                  <p className="text-sm text-slate-400 mb-1">Email</p>
-                  <a href="mailto:shahzadahamadp@gmail.com" className="text-slate-200 font-medium hover:text-accent transition-colors text-lg">
+                  <p className="text-sm text-slate-500 dark:text-slate-400 mb-1">Email</p>
+                  <a href="mailto:shahzadahamadp@gmail.com" className="text-slate-900 dark:text-slate-200 font-medium hover:text-accent transition-colors text-lg">
                     shahzadahamadp@gmail.com
                   </a>
                 </div>
               </div>
               
-              <div className="hidden sm:block w-px h-12 bg-slate-800"></div>
+              <div className="hidden sm:block w-px h-12 bg-slate-200 dark:bg-slate-800"></div>
 
               <div className="flex items-center gap-4">
-                <div className="p-4 bg-slate-800 rounded-full text-accent shadow-lg">
+                <div className="p-4 bg-slate-100 dark:bg-slate-800 rounded-full text-accent shadow-lg">
                   <MapPin className="w-6 h-6" />
                 </div>
                 <div className="text-left">
-                  <p className="text-sm text-slate-400 mb-1">Location</p>
-                  <p className="text-slate-200 font-medium text-lg">Bangalore, India</p>
+                  <p className="text-sm text-slate-500 dark:text-slate-400 mb-1">Location</p>
+                  <p className="text-slate-900 dark:text-slate-200 font-medium text-lg">Bangalore, India</p>
                 </div>
               </div>
             </div>
 
-            <div className="w-full pt-8 border-t border-slate-800/80">
-              <p className="text-sm text-slate-400 mb-6 uppercase tracking-wider font-semibold">Connect on social</p>
+            <div className="w-full pt-8 border-t border-slate-200 dark:border-slate-800/80">
+              <p className="text-sm text-slate-500 dark:text-slate-400 mb-6 uppercase tracking-wider font-semibold">Connect on social</p>
               <div className="flex justify-center gap-6">
-                <a href="https://github.com/shahzadahamad" target="_blank" rel="noopener noreferrer" className="p-4 bg-slate-800 rounded-full text-slate-300 hover:text-accent hover:bg-slate-800/80 hover:scale-110 hover:shadow-lg hover:shadow-accent/20 transition-all duration-300">
+                <a href="https://github.com/shahzadahamad" target="_blank" rel="noopener noreferrer" className="p-4 bg-slate-100 dark:bg-slate-800 rounded-full text-slate-700 dark:text-slate-300 hover:text-accent hover:bg-slate-200 dark:hover:bg-slate-800/80 hover:scale-110 hover:shadow-lg hover:shadow-accent/20 transition-all duration-300">
                   <GithubIcon />
                 </a>
-                <a href="https://www.linkedin.com/in/shahzad-ahamad-p" target="_blank" rel="noopener noreferrer" className="p-4 bg-slate-800 rounded-full text-slate-300 hover:text-accent hover:bg-slate-800/80 hover:scale-110 hover:shadow-lg hover:shadow-accent/20 transition-all duration-300">
+                <a href="https://www.linkedin.com/in/shahzad-ahamad-p" target="_blank" rel="noopener noreferrer" className="p-4 bg-slate-100 dark:bg-slate-800 rounded-full text-slate-700 dark:text-slate-300 hover:text-accent hover:bg-slate-200 dark:hover:bg-slate-800/80 hover:scale-110 hover:shadow-lg hover:shadow-accent/20 transition-all duration-300">
                   <LinkedinIcon />
                 </a>
-                <a href="https://x.com/ShahzadAhamadP_" target="_blank" rel="noopener noreferrer" className="p-4 bg-slate-800 rounded-full text-slate-300 hover:text-accent hover:bg-slate-800/80 hover:scale-110 hover:shadow-lg hover:shadow-accent/20 transition-all duration-300">
+                <a href="https://x.com/ShahzadAhamadP_" target="_blank" rel="noopener noreferrer" className="p-4 bg-slate-100 dark:bg-slate-800 rounded-full text-slate-700 dark:text-slate-300 hover:text-accent hover:bg-slate-200 dark:hover:bg-slate-800/80 hover:scale-110 hover:shadow-lg hover:shadow-accent/20 transition-all duration-300">
                   <TwitterIcon />
                 </a>
               </div>

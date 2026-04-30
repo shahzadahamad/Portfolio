@@ -45,19 +45,19 @@ export default function About() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
       >
-        <h2 className="text-3xl md:text-4xl font-bold mb-8 text-white">About <span className="text-accent">Me</span></h2>
+        <h2 className="text-3xl md:text-4xl font-bold mb-8 text-slate-900 dark:text-white">About <span className="text-accent">Me</span></h2>
         
-        <div className="bg-slate-900/50 border border-slate-800 rounded-2xl p-8 mb-12 shadow-xl">
-          <p className="text-slate-300 text-lg leading-relaxed mb-6">
+        <div className="bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-2xl p-8 mb-12 shadow-xl">
+          <p className="text-slate-700 dark:text-slate-300 text-lg leading-relaxed mb-6">
             I'm a self-taught MERN stack developer with a strong passion for software development and problem-solving. I focus on building robust, scalable applications using modern web technologies and architectural patterns.
           </p>
-          <p className="text-slate-300 text-lg leading-relaxed">
+          <p className="text-slate-700 dark:text-slate-300 text-lg leading-relaxed">
             My journey into programming has been entirely self-directed. I've explored various architectures, from MVC to microservices, and I am continuously expanding my knowledge—currently diving into Python.
           </p>
         </div>
 
         <div className="mb-12">
-          <h3 className="text-2xl font-semibold mb-6 text-white flex items-center gap-2">
+          <h3 className="text-2xl font-semibold mb-6 text-slate-900 dark:text-white flex items-center gap-2">
             <Terminal className="text-accent" /> Tech Stack & Tools
           </h3>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
@@ -69,10 +69,10 @@ export default function About() {
                   initial={{ opacity: 0, scale: 0.9 }}
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ delay: index * 0.1 }}
-                  className="flex items-center gap-3 bg-slate-800/50 hover:bg-slate-800 border border-slate-700/50 rounded-xl p-4 transition-colors group"
+                  className="flex items-center gap-3 bg-slate-50 dark:bg-slate-800/50 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-700/50 rounded-xl p-4 transition-colors group"
                 >
                   <Icon className="w-5 h-5 text-accent group-hover:scale-110 transition-transform" />
-                  <span className="text-slate-200 font-medium">{skill.name}</span>
+                  <span className="text-slate-900 dark:text-slate-200 font-medium">{skill.name}</span>
                 </motion.div>
               );
             })}
@@ -80,7 +80,7 @@ export default function About() {
         </div>
 
         <div>
-          <h3 className="text-2xl font-semibold mb-6 text-white flex items-center gap-2">
+          <h3 className="text-2xl font-semibold mb-6 text-slate-900 dark:text-white flex items-center gap-2">
             <Server className="text-accent" /> Areas of Expertise
           </h3>
           <div className="flex flex-wrap gap-3">
